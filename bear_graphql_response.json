@@ -1,0 +1,156 @@
+{
+    "data": {
+        "product": {
+            "id": "gid://shopify/Product/9284866375931",
+            "title": "UNIT-MT",
+            "vendor": "Mustard Solid Flat Knit Regular Fit Polo with \u201cBEAR\u201d Logo",
+            "onlineStoreUrl": "https://thebearhouse.com/products/unit-mt",
+            "tags": [
+                "Button",
+                "Casual",
+                "Cotton Blend",
+                "Half Sleeve",
+                "Knitted",
+                "made in india",
+                "Mustard",
+                "new",
+                "polo",
+                "PoloRegularFitHalfSleeve",
+                "Regular Fit",
+                "Solid"
+            ],
+            "priceRange": {
+                "minVariantPrice": {
+                    "amount": "1899.0"
+                },
+                "maxVariantPrice": {
+                    "amount": "1899.0"
+                }
+            },
+            "images": {
+                "nodes": [
+                    {
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-UNIT-MT__1.jpg?v=1776333594"
+                    },
+                    {
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-UNIT-MT__2.jpg?v=1776333594"
+                    },
+                    {
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-UNIT-MT__5.jpg?v=1776333594"
+                    },
+                    {
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-UNIT-MT__3.jpg?v=1776333594"
+                    },
+                    {
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-UNIT-MT__6.jpg?v=1776333594"
+                    },
+                    {
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-UNIT-MT__4.jpg?v=1776333594"
+                    },
+                    {
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-UNIT-MT__8.jpg?v=1776333594"
+                    },
+                    {
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-UNIT-MT__7.jpg?v=1776333594"
+                    },
+                    {
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-UNIT-MT__9.jpg?v=1776333594"
+                    }
+                ]
+            },
+            "variants": {
+                "nodes": [
+                    {
+                        "availableForSale": true,
+                        "currentlyNotInStock": false,
+                        "sku": "POL-UNIT-MT-S",
+                        "title": "S",
+                        "compareAtPrice": {
+                            "amount": "1899.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "value": "S"
+                            }
+                        ]
+                    },
+                    {
+                        "availableForSale": true,
+                        "currentlyNotInStock": false,
+                        "sku": "POL-UNIT-MT-M",
+                        "title": "M",
+                        "compareAtPrice": {
+                            "amount": "1899.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "value": "M"
+                            }
+                        ]
+                    },
+                    {
+                        "availableForSale": true,
+                        "currentlyNotInStock": false,
+                        "sku": "POL-UNIT-MT-L",
+                        "title": "L",
+                        "compareAtPrice": {
+                            "amount": "1899.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "value": "L"
+                            }
+                        ]
+                    },
+                    {
+                        "availableForSale": false,
+                        "currentlyNotInStock": false,
+                        "sku": "POL-UNIT-MT-XL",
+                        "title": "XL",
+                        "compareAtPrice": {
+                            "amount": "1899.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "value": "XL"
+                            }
+                        ]
+                    },
+                    {
+                        "availableForSale": true,
+                        "currentlyNotInStock": false,
+                        "sku": "POL-UNIT-MT-XXL",
+                        "title": "XXL",
+                        "compareAtPrice": {
+                            "amount": "1899.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "value": "XXL"
+                            }
+                        ]
+                    },
+                    {
+                        "availableForSale": true,
+                        "currentlyNotInStock": false,
+                        "sku": "POL-UNIT-MT-3XL",
+                        "title": "3XL",
+                        "compareAtPrice": {
+                            "amount": "1899.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "value": "3XL"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    },
+    "extensions": {
+        "cost": {
+            "requestedQueryCost": 26
+        }
+    }
+}

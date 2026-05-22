@@ -1,0 +1,334 @@
+{
+    "data": {
+        "product": {
+            "id": "gid://shopify/Product/9290508927227",
+            "handle": "doraha-cr",
+            "title": "DORAHA-CR",
+            "vendor": "Elevated Straight Fit Cream Viscose Trousers",
+            "availableForSale": true,
+            "onlineStoreUrl": "https://thebearhouse.com/products/doraha-cr",
+            "tags": [
+                "Button And Zip",
+                "Casual",
+                "Cream",
+                "made in india",
+                "new",
+                "RIZAROStraightFit",
+                "Solid",
+                "Straight Fit",
+                "Trousers",
+                "Viscose",
+                "Woven"
+            ],
+            "publishedAt": "2026-04-18T13:27:10Z",
+            "priceRange": {
+                "maxVariantPrice": {
+                    "amount": "2599.0"
+                },
+                "minVariantPrice": {
+                    "amount": "2599.0"
+                }
+            },
+            "featuredImage": {
+                "id": "gid://shopify/ProductImage/49441027916027",
+                "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/2_710ab04e-7467-4696-8bfa-a99432ff7d6f.jpg?v=1776518753"
+            },
+            "options": [
+                {
+                    "id": "gid://shopify/ProductOption/12044699664635",
+                    "name": "Size",
+                    "values": [
+                        "28",
+                        "30",
+                        "32",
+                        "34",
+                        "36",
+                        "38",
+                        "40"
+                    ],
+                    "optionValues": [
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4656715596027",
+                            "name": "28"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4656715628795",
+                            "name": "30"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4656715661563",
+                            "name": "32"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4656715694331",
+                            "name": "34"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4656715727099",
+                            "name": "36"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4656715759867",
+                            "name": "38"
+                        },
+                        {
+                            "id": "gid://shopify/ProductOptionValue/4656715792635",
+                            "name": "40"
+                        }
+                    ]
+                }
+            ],
+            "images": {
+                "nodes": [
+                    {
+                        "id": "gid://shopify/ProductImage/49441027916027",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/2_710ab04e-7467-4696-8bfa-a99432ff7d6f.jpg?v=1776518753",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/49441027948795",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_e7811dea-87c8-4190-8550-fd48243ef9ba.jpg?v=1776518753",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/49441027981563",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/4_8c169c50-e48c-40cb-84fe-8f8ce676be33.jpg?v=1776518753",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/49441028014331",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/5_1dfe2dfd-8aa8-4324-b8ca-33f291680b1b.jpg?v=1776518753",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/49441028047099",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/6_83d6bb5b-8149-4828-8fab-35e78a454fd3.jpg?v=1776518753",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/49441028079867",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/7_8e7a84a1-f320-4b8f-8909-17e7e82263fe.jpg?v=1776518753",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/49441028112635",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/8_48b08332-aa6b-4fd5-9c60-30e8744e132c.jpg?v=1776518753",
+                        "altText": null
+                    },
+                    {
+                        "id": "gid://shopify/ProductImage/49441027883259",
+                        "url": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/1_88b1b1ba-e226-4c65-b832-2dc8a3f9ca1f.jpg?v=1776518753",
+                        "altText": null
+                    }
+                ]
+            },
+            "variants": {
+                "nodes": [
+                    {
+                        "id": "gid://shopify/ProductVariant/48755317473531",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "28"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/49441027916027",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/2_710ab04e-7467-4696-8bfa-a99432ff7d6f.jpg?v=1776518753",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "title": "28",
+                        "sku": "TRO-DORAHA-CR-28"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/48755317506299",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "30"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/49441027916027",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/2_710ab04e-7467-4696-8bfa-a99432ff7d6f.jpg?v=1776518753",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "title": "30",
+                        "sku": "TRO-DORAHA-CR-30"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/48755317539067",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "32"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/49441027916027",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/2_710ab04e-7467-4696-8bfa-a99432ff7d6f.jpg?v=1776518753",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "title": "32",
+                        "sku": "TRO-DORAHA-CR-32"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/48755317571835",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "34"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/49441027916027",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/2_710ab04e-7467-4696-8bfa-a99432ff7d6f.jpg?v=1776518753",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "title": "34",
+                        "sku": "TRO-DORAHA-CR-34"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/48755317604603",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "36"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/49441027916027",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/2_710ab04e-7467-4696-8bfa-a99432ff7d6f.jpg?v=1776518753",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "title": "36",
+                        "sku": "TRO-DORAHA-CR-36"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/48755317637371",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "38"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/49441027916027",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/2_710ab04e-7467-4696-8bfa-a99432ff7d6f.jpg?v=1776518753",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "title": "38",
+                        "sku": "TRO-DORAHA-CR-38"
+                    },
+                    {
+                        "id": "gid://shopify/ProductVariant/48755317670139",
+                        "availableForSale": true,
+                        "compareAtPrice": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "selectedOptions": [
+                            {
+                                "name": "Size",
+                                "value": "40"
+                            }
+                        ],
+                        "currentlyNotInStock": false,
+                        "featured_image": {
+                            "id": "gid://shopify/ProductImage/49441027916027",
+                            "src": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/2_710ab04e-7467-4696-8bfa-a99432ff7d6f.jpg?v=1776518753",
+                            "altText": null
+                        },
+                        "price": {
+                            "currencyCode": "INR",
+                            "amount": "2599.0"
+                        },
+                        "title": "40",
+                        "sku": "TRO-DORAHA-CR-40"
+                    }
+                ],
+                "pageInfo": {
+                    "hasNextPage": false,
+                    "endCursor": "eyJsYXN0X2lkIjo0ODc1NTMxNzY3MDEzOSwibGFzdF92YWx1ZSI6Nywib2Zmc2V0Ijo2fQ=="
+                }
+            },
+            "compareAtPriceRange": {
+                "maxVariantPrice": {
+                    "amount": "2599.0"
+                },
+                "minVariantPrice": {
+                    "amount": "2599.0"
+                }
+            }
+        }
+    },
+    "extensions": {
+        "context": {
+            "country": "IN",
+            "language": "EN"
+        },
+        "cost": {
+            "requestedQueryCost": 89
+        }
+    }
+}
